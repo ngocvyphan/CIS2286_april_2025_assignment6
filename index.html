@@ -1,0 +1,199 @@
+<!--Name: Phan Ngoc Vy
+Topic: Sass
+Course: CIS-2286 Internet Programming II-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Custom Bootstrap</title>
+    <link href="./css/custom.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+            crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <script src="./javascript/javascript.js"></script>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div id="navbar" class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Features</a>
+                </li>
+                <!--<li class="nav-item">
+                    <a class="nav-link" href="#">Pricing</a>
+                </li>-->
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div>
+    <div class="row">
+        <div class="col col-lg-8">
+            <div id="factBox" class="container-lg p-2 overflow-y-scroll">
+                <h1 class="p-2">10 Awesome Dog Facts</h1>
+                <div class="p-2">
+                    <h3>1. Dogs are the most popular pet on the planet!</h3>
+                    <p>A third of ALL households around the world have a dog. These playful, friendly, loyal animals
+                        make great
+                        companions, but they can also be fierce and tough protectors, or intelligent helpers.Å</p>
+                </div>
+
+
+                <div class="p-2">
+                    <h3>2. They evolved from a now-extinct species of wolf.</h3>
+                    <p>Dogs were the first animal domesticated (tamed) by humans, over 20,000 years ago! As they evolved
+                        from
+                        wolves, their skulls, teeth and paws shrank, and they became more docile and obedient.</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>3. They can learn over 100 words and gestures!</h3>
+                    <p>Dogs are thought to be as smart as two-year-old children (and much easier to train!), so many
+                        owners teach
+                        them
+                        commands and tricks.</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>4. Dog noses are at least 40x more sensitive than ours!</h3>
+                    <p>These clever canines have an incredible sense of smell – allowing them to follow scent trails
+                        days after they
+                        were left. Amazingly, bloodhounds‘ sense of smell is so spot on that it can be used as evidence
+                        in
+                        court!</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>5. Many work as assistance dogs, helping humans!</h3>
+                    <p>Many dogs are trained to work as guide dogs, helping blind people get around safely. Others are
+                        assistance dogs,
+                        who keep their owners calm and safe, while some brave hounds are search and rescue dogs, who
+                        help human
+                        rescuers
+                        save people from danger.</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>6. They only sweat from their paws, and have to cool down by panting.</h3>
+                    <p>The sweat is much oilier than humans’, and it contains lots of chemicals that only other dogs can
+                        detect. Weirdly, it also makes many dog paws smell of cheesy crisps!</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>7. They can be right or left-pawed!</h3>
+                    <p>Like humans, most dogs have a dominant hand – or in their case, paw! To figure out which one it
+                        is, you can conduct a simple science experiment…
+
+                        Watch a dog moving from standing still to walking forwards. Do they start walking with their
+                        left leg, or their right? Watch several times, noting down the starting leg each time, and see
+                        if there’s a pattern. Many dogs will often lead with the same leg – their dominant one!</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>8. The Ancient Egyptians saw dogs as god-like!</h3>
+                    <p>Ancient breeds like the Saluki lived in the lavish palaces of Egyptian royalty! The pampered
+                        pooches had their own servants, were decked out in jewelled collars, and ate only the finest
+                        meats.</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>9. Dogs use body language to express their feelings.</h3>
+                    <p>From their ears to their eyebrows, shoulders, and tail, dogs often use signals and smells, rather
+                        than sound, to communicate! Their posture makes a big difference, too.
+
+                        Next time you see a dog interacting with a person or other dog, pay close attention. Are they
+                        shrinking themselves down small, or standing up big and tall? What do you think they’re trying
+                        to say?</p>
+                </div>
+
+                <div class="p-2">
+                    <h3>10. Owning a dog is a BIG responsibility!</h3>
+                    <p>Just like humans, dogs have feelings and needs, and they have to be taken care of properly. They
+                        need regular walking, healthy food, a clean, cosy place to sleep and lots and lots of love and
+                        affection! Make sure you and your family think carefully before you get a dog (or any pet!) to
+                        make sure you have the time and means to take one on.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col col-lg-4">
+            <div id="carouselExample" class="carousel carousel-dark slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img id="dogImage" src="./img/dog01.jpg" class="d-block w-50 h-50 d-inline-block"
+                             alt="Picture of a Dog">
+                    </div>
+                </div>
+                <button id="carousel-control-prev" class="carousel-control-prev" type="button"
+                        onclick="getRandomImage()" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button id="carousel-control-next" class="carousel-control-next" type="button"
+                        onclick="getRandomImage()"
+                        data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="keywordBox" class="container-lg p-2 m-5">
+    <h1> Keywords</h1>
+    <div class="row p-2">
+        <div class="col bg-primary-dark-1 text-white">German Sheppard</div>
+        <div class="col bg-primary-dark-2 text-white">Bulldog</div>
+        <div class="col bg-primary-dark-3 text-white">Labrador Retriever</div>
+        <div class="col bg-primary-dark-4 text-white">Pug</div>
+        <div class="col bg-primary-dark-5 text-white">Poodle</div>
+        <div class="col bg-primary-dark-6 text-white">Border Collie</div>
+        <div class="col bg-primary-dark-7 text-white">Pomeranian</div>
+        <div class="col bg-primary-dark-8 text-white">Basenji</div>
+    </div>
+    <div class="row p-2">
+        <div class="col bg-purple-white-1 text-white">Golden Retriever</div>
+        <div class="col bg-purple-white-2 text-white">French Bulldog</div>
+        <div class="col bg-purple-white-3 text-white">Siberian Husky</div>
+        <div class="col bg-purple-white-4 text-white">Beagle</div>
+        <div class="col bg-purple-white-5 text-white">Rottweiler</div>
+    </div>
+    <div class="row p-2">
+        <div class="col bg-primary-white-1 text-white">Airedale Terrier</div>
+        <div class="col bg-primary-white-2 text-white">Australian Shepherd</div>
+        <div class="col bg-primary-white-3 text-white">American Eskimo Dog</div>
+        <div class="col bg-primary-white-4 text-white">Bichon Frise</div>
+        <div class="col bg-primary-white-5 text-white">Yorkshire Terrier</div>
+        <div class="col bg-primary-white-6 text-white">Havanese</div>
+        <div class="col bg-primary-white-7 text-white">Boston Terrier</div>
+    </div>
+    <div class="row p-2">
+        <div class="col bg-purple-dark-1 text-white">Sheltie</div>
+        <div class="col bg-purple-dark-2 text-white">Sarabi Dog</div>
+        <div class="col bg-purple-dark-3 text-white">Samoyed</div>
+        <div class="col bg-purple-dark-4 text-white">Shiba Inu</div>
+        <div class="col bg-purple-dark-5 text-white">Newfoundland dog</div>
+        <div class="col bg-purple-dark-6 text-white">Basset Hound</div>
+        <div class="col bg-purple-dark-7 text-white">Chow Chow</div>
+        <div class="col bg-purple-dark-8 text-white">Shih Tzu</div>
+    </div>
+</div>
+</body>
+</html>
